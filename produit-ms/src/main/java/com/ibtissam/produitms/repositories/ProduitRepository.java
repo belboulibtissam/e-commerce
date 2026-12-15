@@ -1,0 +1,7 @@
+package com.ibtissam.produitms.repositories;
+
+import com.ibtissam.produitms.entities.Produit;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+public interface ProduitRepository extends JpaRepository<Produit, Long> {
+}
